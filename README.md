@@ -25,7 +25,7 @@ This project provides an application that allows users to convert data between J
 
 2. **Clone the Repository**:
    ```bash
-   git clone https://github.com/kenanozt1/JSON-XML-Converter.git
+   git clone https://github.com/kenanozturkk/JSON-XML-Converter.git
    ```
 
 3. **Install Project Dependencies**:
@@ -57,4 +57,4 @@ This project is licensed under the [MIT License](LICENSE).
 ## Contact
 
 - Project Owner: [Kenan Öztürk](mailto:kenan.ozturk@hotmail.com.com)
-- GitHub: [https://github.com/kenanozt1](https://github.com/kenanozt1)
+- GitHub: [https://github.com/kenanozturkk](https://github.com/kenanozturkk)
