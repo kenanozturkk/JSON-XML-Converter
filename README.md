@@ -56,5 +56,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Contact
 
-- Project Owner: [Kenan Öztürk](mailto:kenan.ozturk@hotmail.com.com)
+- Project Owner: [Kenan Öztürk](https://www.ozturkkenan.com)
 - GitHub: [https://github.com/kenanozturkk](https://github.com/kenanozturkk)
